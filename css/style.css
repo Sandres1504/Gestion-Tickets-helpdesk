@@ -1,0 +1,37 @@
+/* Estilos para los estados de los tickets */
+.status-abierto { background-color: #f4b7bc; color: white; padding: 5px 10px; border-radius: 20px; font-size: 0.85rem; }
+.status-proceso { background-color: #ffa502; color: white; padding: 5px 10px; border-radius: 20px; font-size: 0.85rem; }
+.status-resuelto { background-color: #2ed573; color: white; padding: 5px 10px; border-radius: 20px; font-size: 0.85rem; }
+
+/* Tarjetas de comentarios tipo Chat */
+.chat-container {
+    max-height: 400px;
+    overflow-y: auto;
+    background: #f1f2f6;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+.mensaje-admin {
+    background-color: #ffffff;
+    border-left: 5px solid #1e90ff;
+    margin-bottom: 15px;
+    padding: 10px;
+    border-radius: 5px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+}
+
+.mensaje-usuario {
+    background-color: #e3f2fd;
+    border-right: 5px solid #2ed573;
+    margin-bottom: 15px;
+    padding: 10px;
+    border-radius: 5px;
+    text-align: right;
+}
+
+.sidebar-nav {
+    background-color: #2f3542;
+    min-height: 100vh;
+    color: white;
+}
